@@ -1,0 +1,82 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+.container{
+    width: min(1000px, 95%);
+    background:#111827;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.5);
+    text-align:center;
+}
+
+h1{
+    margin-bottom:30px;
+    font-size:35px;
+}
+
+.school_grid{
+    height: 60vh;
+    display:flex;
+    flex-wrap: wrap;
+    width: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    align-content: flex-start;
+    gap: 20px;
+    padding-top: 10px;
+}
+.school_card{
+    width: 274px;
+    background:#1f2937;
+    padding:10px;
+    border-radius:10px;
+    cursor:pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+    border:2px solid transparent;
+}
+
+.school_card:hover{
+    transform:translateY(-6px);
+    border:2px solid #38bdf8;
+    box-shadow:0 10px 20px rgba(56,189,248,0.3);
+}
+
+.logo{
+    height: 50px;
+    width: 80px;
+    object-fit: contain;
+}
+
+
+.back{
+    margin-top:30px;
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    background:#374151;
+    color:white;
+    cursor:pointer;
+}
+
+.back:hover{
+    background:#4b5563;
+}
+
+a{
+    text-decoration: none;
+    color:white;
+}
